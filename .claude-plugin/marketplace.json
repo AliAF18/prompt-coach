@@ -1,0 +1,5 @@
+{
+  "name": "prompt-coach",
+  "owner": { "name": "AliAF" },
+  "plugins": [{ "name": "prompt-coach", "source": "./" }]
+}

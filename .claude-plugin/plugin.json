@@ -1,0 +1,8 @@
+{
+  "name": "prompt-coach",
+  "version": "0.1.0",
+  "description": "Checks the prompt draft and suggests a stronger, more specific version.",
+  "author": { "name": "AliAF" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
